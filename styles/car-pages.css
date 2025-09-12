@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-top: 40px;
+}
+
+.car-title {
+    text-align: center;
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #d32f2f;
+}
+
+.car-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 30px;
+    border-radius: 10px;
+}
+
+.specs {
+    margin-bottom: 20px;
+}
+
+.specs h2 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #d32f2f;
+    display: inline-block;
+}
+
+.specs ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.specs li {
+    padding: 5px 0;
+}
+
+.description {
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 0.9em;
+    color: #777;
+}
